@@ -1,0 +1,225 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- SEO META TAGS -->
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Frontend Developer Portfolio Website">
+
+  <meta
+    name="keywords"
+    content="HTML5, CSS3, Portfolio, Frontend Developer">
+
+  <meta
+    name="author"
+    content="Veena">
+
+  <title>Veena Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1>Veena Portfolio</h1>
+
+    <!-- SEMANTIC NAVIGATION -->
+
+    <nav aria-label="Main Navigation">
+
+      <ul>
+
+        <li>
+          <a href="#home">Home</a>
+        </li>
+
+        <li>
+          <a href="#about">About</a>
+        </li>
+
+        <li>
+          <a href="#projects">Projects</a>
+        </li>
+
+        <li>
+          <a href="#contact">Contact</a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+
+  <main>
+
+    <!-- HOME SECTION -->
+
+    <section id="home">
+
+      <h2>Welcome</h2>
+
+      <!-- ACCESSIBLE IMAGE -->
+
+      <img
+        src="profile.jpg"
+        alt="Profile photo of Veena"
+        width="200">
+
+      <p>
+        Frontend Developer passionate about
+        building responsive and accessible websites.
+      </p>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+      <h2>About Me</h2>
+
+      <article>
+
+        <p>
+          I am learning Full Stack Development
+          and creating projects using HTML,
+          CSS, JavaScript, Python, and SQL.
+        </p>
+
+      </article>
+
+    </section>
+
+    <!-- PROJECT SECTION -->
+
+    <section id="projects">
+
+      <h2>Projects</h2>
+
+      <article>
+
+        <h3>Todo App</h3>
+
+        <p>
+          Responsive task management application
+          using JavaScript.
+        </p>
+
+      </article>
+
+      <article>
+
+        <h3>Weather Dashboard</h3>
+
+        <p>
+          Real-time weather application using
+          REST API and async JavaScript.
+        </p>
+
+      </article>
+
+      <article>
+
+        <h3>AI Automation Workflow</h3>
+
+        <p>
+          AI-powered workflow using Cursor IDE,
+          Pipedream, and MCP Server.
+        </p>
+
+      </article>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact">
+
+      <h2>Contact Me</h2>
+
+      <!-- ACCESSIBLE FORM -->
+
+      <form>
+
+        <!-- LABEL -->
+
+        <label for="name">
+          Name
+        </label>
+
+        <input
+          type="text"
+          id="name"
+          name="name"
+          required
+          aria-label="Enter your name">
+
+        <label for="email">
+          Email
+        </label>
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          aria-label="Enter your email">
+
+        <label for="message">
+          Message
+        </label>
+
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          aria-label="Enter your message"></textarea>
+
+        <!-- KEYBOARD ACCESSIBLE BUTTON -->
+
+        <button
+          type="submit"
+          tabindex="0">
+
+          Send Message
+
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 Veena Portfolio
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
